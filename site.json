@@ -4,7 +4,7 @@
   "name": "gaichat",
   "tagline": "Gen AI",
   "composePlaceholder": "What tool did you actually use today?",
-  "emptyState": "This room is empty. Sign in with email to post about using the tools. Guest can browse only. Tools, not oracles. Not a model. Not grokchat.",
+  "emptyState": "This room is empty. Sign in with email to post about using the tools. Guest can browse only. Tools, not oracles. Not a model.",
   "theme": {
     "bg": "#eef6f3",
     "surface": "#f7fbf9",
@@ -37,7 +37,7 @@
     {
       "tag": "Culture",
       "headline": "Tools, not oracles.",
-      "snippet": "Gen AI at gaichat.com. Same room, same name on the door. Not grokchat.",
+      "snippet": "Gen AI at gaichat.com. Same room, same name on the door.",
       "meta": "Sticky"
     },
     {
@@ -55,7 +55,7 @@
     {
       "tag": "Trust",
       "headline": "No invented rankings.",
-      "snippet": "Tools, not oracles. Not a model. Not grokchat.",
+      "snippet": "Tools, not oracles. Not a model.",
       "meta": "Sticky"
     }
   ],
@@ -115,7 +115,7 @@
     {
       "tag": "Room Brief",
       "title": "How the room talks",
-      "snippet": "Tools not oracles; no grokchat; no rankings. Sticky culture line."
+      "snippet": "Tools not oracles; no rankings. Sticky culture line."
     },
     {
       "tag": "Trust",
@@ -152,7 +152,7 @@
     "title": "Room Brief",
     "kicker": "Gen AI · gaichat.com",
     "meta": "Tools, not oracles",
-    "footer": "Tools, not oracles. Not a model. Not grokchat. No invented rankings.",
+    "footer": "Tools, not oracles. Not a model. No invented rankings.",
     "maxCards": 4,
     "outbound": [
       {
