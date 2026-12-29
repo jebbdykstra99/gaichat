@@ -1,6 +1,6 @@
 # gaichat.com - Gen AI ("Tools, not oracles.")
 
-> gaichat.com (wordmark: Gen AI / Generative AI; siteId: "gai" / "gaichat") is an unofficial, practitioner-run discussion room in the SubX family for people who use generative AI as working tools rather than oracles. It is not grokchat (grokchat stays dark), is not a foundation model, and never invents proprietary model rankings. The site is a public beta, open to search indexing.
+> gaichat.com (wordmark: Gen AI / Generative AI; siteId: "gai" / "gaichat") is an unofficial, practitioner-run discussion room in the SubX family for people who use generative AI as working tools rather than oracles. It is not a foundation model, and never invents proprietary model rankings. The site is a public beta, open to search indexing.
 
 ## Operator & Editorial Team
 - Operator: SubX, LLC, a Colorado limited liability company (Colorado Secretary of State ID# 20268297411)
